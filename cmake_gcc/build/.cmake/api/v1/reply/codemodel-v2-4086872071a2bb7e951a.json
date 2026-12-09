@@ -1,0 +1,78 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-base-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.25"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "base",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "zwave_soc_multilevel_sensor_ota",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "bootloader-storage-internal-single-zwave-ota::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-bootloader-storage-internal-single-zwave-ota-base-1c42b65b3252de6034a6.json",
+					"name" : "bootloader-storage-internal-single-zwave-ota",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "postbuild::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-postbuild-base-4dc2425f282746c8dfd3.json",
+					"name" : "postbuild",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "zwave_soc_multilevel_sensor::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-zwave_soc_multilevel_sensor-base-da0366f4b460597e9b3c.json",
+					"name" : "zwave_soc_multilevel_sensor",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build",
+		"source" : "F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
