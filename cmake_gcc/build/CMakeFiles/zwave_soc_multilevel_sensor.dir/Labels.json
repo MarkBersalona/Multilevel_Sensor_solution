@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/CMakeFiles/zwave_soc_multilevel_sensor-base"
+		},
+		{
+			"file" : "F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/CMakeFiles/zwave_soc_multilevel_sensor-(CONFIG).rule"
+		},
+		{
+			"file" : "F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/CMakeFiles/(CONFIG)/zwave_soc_multilevel_sensor-complete.rule"
+		},
+		{
+			"file" : "F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/zwave_soc_multilevel_sensor-prefix/src/zwave_soc_multilevel_sensor-stamp/(CONFIG)/zwave_soc_multilevel_sensor-build.rule"
+		},
+		{
+			"file" : "F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/zwave_soc_multilevel_sensor-prefix/src/zwave_soc_multilevel_sensor-stamp/(CONFIG)/zwave_soc_multilevel_sensor-configure.rule"
+		},
+		{
+			"file" : "F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/zwave_soc_multilevel_sensor-prefix/src/zwave_soc_multilevel_sensor-stamp/(CONFIG)/zwave_soc_multilevel_sensor-download.rule"
+		},
+		{
+			"file" : "F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/zwave_soc_multilevel_sensor-prefix/src/zwave_soc_multilevel_sensor-stamp/(CONFIG)/zwave_soc_multilevel_sensor-install.rule"
+		},
+		{
+			"file" : "F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/zwave_soc_multilevel_sensor-prefix/src/zwave_soc_multilevel_sensor-stamp/(CONFIG)/zwave_soc_multilevel_sensor-mkdir.rule"
+		},
+		{
+			"file" : "F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/zwave_soc_multilevel_sensor-prefix/src/zwave_soc_multilevel_sensor-stamp/(CONFIG)/zwave_soc_multilevel_sensor-patch.rule"
+		},
+		{
+			"file" : "F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/zwave_soc_multilevel_sensor-prefix/src/zwave_soc_multilevel_sensor-stamp/(CONFIG)/zwave_soc_multilevel_sensor-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"zwave_soc_multilevel_sensor"
+		],
+		"name" : "zwave_soc_multilevel_sensor"
+	}
+}

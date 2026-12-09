@@ -1,0 +1,6 @@
+{
+  "sdkRoot" : "C:/Users/mbersalona/.silabs/slt/installs/conan/p/simplf21f16a407b39/p/",
+  "apackRoot" : "C:\\Users\\mbersalona\\.silabs\\slt\\installs\\conan\\p\\simplf21f16a407b39\\p\\zwave_cc_configurator",
+  "partOpn" : "efr32zg23b020f512im48",
+  "boards" : "brd4210arevA01,brd4002brevA01"
+}

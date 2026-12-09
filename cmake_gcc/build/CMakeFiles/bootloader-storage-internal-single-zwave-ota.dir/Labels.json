@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/CMakeFiles/bootloader-storage-internal-single-zwave-ota-base"
+		},
+		{
+			"file" : "F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/CMakeFiles/bootloader-storage-internal-single-zwave-ota-(CONFIG).rule"
+		},
+		{
+			"file" : "F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/CMakeFiles/(CONFIG)/bootloader-storage-internal-single-zwave-ota-complete.rule"
+		},
+		{
+			"file" : "F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/bootloader-storage-internal-single-zwave-ota-prefix/src/bootloader-storage-internal-single-zwave-ota-stamp/(CONFIG)/bootloader-storage-internal-single-zwave-ota-build.rule"
+		},
+		{
+			"file" : "F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/bootloader-storage-internal-single-zwave-ota-prefix/src/bootloader-storage-internal-single-zwave-ota-stamp/(CONFIG)/bootloader-storage-internal-single-zwave-ota-configure.rule"
+		},
+		{
+			"file" : "F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/bootloader-storage-internal-single-zwave-ota-prefix/src/bootloader-storage-internal-single-zwave-ota-stamp/(CONFIG)/bootloader-storage-internal-single-zwave-ota-download.rule"
+		},
+		{
+			"file" : "F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/bootloader-storage-internal-single-zwave-ota-prefix/src/bootloader-storage-internal-single-zwave-ota-stamp/(CONFIG)/bootloader-storage-internal-single-zwave-ota-install.rule"
+		},
+		{
+			"file" : "F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/bootloader-storage-internal-single-zwave-ota-prefix/src/bootloader-storage-internal-single-zwave-ota-stamp/(CONFIG)/bootloader-storage-internal-single-zwave-ota-mkdir.rule"
+		},
+		{
+			"file" : "F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/bootloader-storage-internal-single-zwave-ota-prefix/src/bootloader-storage-internal-single-zwave-ota-stamp/(CONFIG)/bootloader-storage-internal-single-zwave-ota-patch.rule"
+		},
+		{
+			"file" : "F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/bootloader-storage-internal-single-zwave-ota-prefix/src/bootloader-storage-internal-single-zwave-ota-stamp/(CONFIG)/bootloader-storage-internal-single-zwave-ota-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"bootloader-storage-internal-single-zwave-ota"
+		],
+		"name" : "bootloader-storage-internal-single-zwave-ota"
+	}
+}

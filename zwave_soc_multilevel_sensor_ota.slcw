@@ -1,0 +1,20 @@
+---
+workspace_name: "zwave_soc_multilevel_sensor_ota"
+label: "ZWave_SoC_MultilevelSensor_Solution"
+quality: "production"
+package: "zwave_sample_app"
+description: "Demonstrates Switch Multilevel Sensor application combined with OTA\
+  \ bootloader. The Z-Wave Switch Multilevel Sensor application shows the ability\
+  \ to advertize numerical sensor readings, such as temperature and humidity, and\
+  \ so on. Multiple parameters can be set for the minimum and maximum values, and\
+  \ a notification will be sent if the measured temperature value is out of the range.\n"
+project:
+- id: "application"
+  path: "zwave_soc_multilevel_sensor\\zwave_soc_multilevel_sensor.slcp"
+  output: "zwave_soc_multilevel_sensor"
+- id: "bootloader"
+  path: "bootloader-storage-internal-single-zwave-ota\\bootloader-storage-internal-single-zwave-ota.slcp"
+  output: "bootloader-storage-internal-single-zwave-ota"
+post_build:
+  profile: "zwave_workspace"
+  path: "zwave_soc_multilevel_sensor_ota.slpb"

@@ -1,0 +1,13 @@
+# Target labels
+ bootloader-storage-internal-single-zwave-ota
+# Source files and their labels
+F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/CMakeFiles/bootloader-storage-internal-single-zwave-ota-base
+F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/CMakeFiles/bootloader-storage-internal-single-zwave-ota-(CONFIG).rule
+F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/CMakeFiles/(CONFIG)/bootloader-storage-internal-single-zwave-ota-complete.rule
+F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/bootloader-storage-internal-single-zwave-ota-prefix/src/bootloader-storage-internal-single-zwave-ota-stamp/(CONFIG)/bootloader-storage-internal-single-zwave-ota-build.rule
+F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/bootloader-storage-internal-single-zwave-ota-prefix/src/bootloader-storage-internal-single-zwave-ota-stamp/(CONFIG)/bootloader-storage-internal-single-zwave-ota-configure.rule
+F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/bootloader-storage-internal-single-zwave-ota-prefix/src/bootloader-storage-internal-single-zwave-ota-stamp/(CONFIG)/bootloader-storage-internal-single-zwave-ota-download.rule
+F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/bootloader-storage-internal-single-zwave-ota-prefix/src/bootloader-storage-internal-single-zwave-ota-stamp/(CONFIG)/bootloader-storage-internal-single-zwave-ota-install.rule
+F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/bootloader-storage-internal-single-zwave-ota-prefix/src/bootloader-storage-internal-single-zwave-ota-stamp/(CONFIG)/bootloader-storage-internal-single-zwave-ota-mkdir.rule
+F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/bootloader-storage-internal-single-zwave-ota-prefix/src/bootloader-storage-internal-single-zwave-ota-stamp/(CONFIG)/bootloader-storage-internal-single-zwave-ota-patch.rule
+F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/bootloader-storage-internal-single-zwave-ota-prefix/src/bootloader-storage-internal-single-zwave-ota-stamp/(CONFIG)/bootloader-storage-internal-single-zwave-ota-update.rule

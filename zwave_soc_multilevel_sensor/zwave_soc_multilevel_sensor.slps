@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="ASCII"?>
+<model:MDescriptors xmlns:model="http://www.silabs.com/ss/Studio.ecore">
+  <descriptors name="zwave_soc_multilevel_sensor">
+    <properties key="projectCommon.sdkId" value="com.silabs.sdk.stack.simplicity_sdk:2026.6.2._6671489352374425998"/>
+    <properties key="universalConfig.relativeWorkspacePath" value="..\..\zwave_soc_multilevel_sensor_ota.slcw"/>
+    <properties key="universalConfig.generationDirectory" value="F:\SiLabs6_projects\Multilevel_Sensor_solution\zwave_soc_multilevel_sensor"/>
+    <properties key="universalConfig.toolchainCompatibility" value="iar llvm gcc"/>
+    <properties key="projectCommon.overwriteCopiedSources" value="false"/>
+    <properties key="projectCommon.boardIds" value="brd4210a:0.0.0.A01 brd4002b:0.0.0.A01"/>
+    <properties key="projectCommon.kitId" value=""/>
+    <properties key="projectCommon.partId" value="mcu.arm.efr32.zg23.efr32zg23b020f512im48"/>
+    <properties key="universalConfig.projectTypeIds" value="visual-studio-code"/>
+    <properties key="projectCommon.importModeId" value="LINK_LIBRARIES"/>
+    <properties key="universalConfig.filteredToolchains" value="iar llvm gcc"/>
+    <properties key="universalConfig.ucProjectCacheState" value="1475511028"/>
+    <properties key="universalConfig.compSelProjInstanceId" value="1795026883847"/>
+  </descriptors>
+</model:MDescriptors>

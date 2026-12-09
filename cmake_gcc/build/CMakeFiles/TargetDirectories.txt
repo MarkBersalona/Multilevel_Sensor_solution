@@ -1,0 +1,5 @@
+F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/CMakeFiles/zwave_soc_multilevel_sensor.dir
+F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/CMakeFiles/bootloader-storage-internal-single-zwave-ota.dir
+F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/CMakeFiles/postbuild.dir
+F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/CMakeFiles/edit_cache.dir
+F:/SiLabs6_projects/Multilevel_Sensor_solution/cmake_gcc/build/CMakeFiles/rebuild_cache.dir
